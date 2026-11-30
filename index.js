@@ -12,7 +12,7 @@ const PORT = process.env.PORT || 3000;
 const PLACES_BASE = 'https://places.googleapis.com/v1/places';
 
 const moodTypes = {
-  reconnect: ['wine_bar', 'bar', 'lounge'],
+  reconnect: reconnect: ['wine_bar', 'bar'],
   laugh: ['comedy_club', 'bowling_alley', 'amusement_center'],
   relax: ['spa', 'massage', 'yoga_studio', 'park'],
   celebrate: ['bar', 'night_club'],
